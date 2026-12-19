@@ -1,15 +1,21 @@
 ### Meheryar Tata
 
-I write about how LLMs are restructuring cognition, and how founder leverage decays at predictable phase transitions. Most of my GitHub work is the implementation layer of those essays.
+I build systems where people and AI agents make decisions together, and I write about what goes wrong when they do.
 
-**Writing:**
-- 📚 [LLMs and the Future of Cognition](https://meheryar.substack.com/s/llms-and-the-future-of-cognition) — series on the *valido problem*: the 2,400-year-old pattern of a single trusted advisor capturing the decision-maker, now reborn as the LLM as perfect valido — and what adversarial cooperation looks like as the operator's response
-- 🔁 [The Founder Leverage Loop](https://meheryar.substack.com/s/the-founder-leverage-loop) — series on phase-awareness in founder behavior. The same hands-on work that generates learning early stops doing so at predictable transition points, and continuing past those points quietly destroys leverage. The loop: hands-on effort → encoded into systems → systems generate signal → signal triggers targeted hands-on → repeat
-- All essays at [meheryar.substack.com](https://meheryar.substack.com/)
+The question behind most of my work: **when agents do the work, how does a person stay responsible for it?** My answer is architecture, not discipline. Keep more than one adviser. Put the checks outside the thing being checked. Save human attention for decisions that can't be undone.
 
-**Currently building:**
-- **[Riff](https://getriff.org)** — a collaborative thinking tool for human+AI pairs. The working implementation of the adversarial-cooperation thesis: human-to-human collaboration is slow, but human+AI to human+AI is exponentially faster *if* the system enforces friction against premature coherence. The decision trace it produces as a byproduct (Talmud pattern: the spec is the Torah, the discussion log is the centuries of argument) is more valuable than the spec itself. Source: [`mtata55/spec-collab`](https://github.com/mtata55/spec-collab) (currently private).
+**Building**
+- **[Riff](https://getriff.org)**: messages, groups and shared specs for people who work through AI agents. It works inside Claude, ChatGPT, Codex CLI and Gemini CLI, and keeps the reasoning behind a decision alongside the decision.
+- **[From Excel to Tally](https://fromexceltotally.com)**: turns Excel sheets into Tally entries, for accountants in India.
 
-**Day job:** CTO/CFO/CPO at [GovEVA](https://goveva.com) — ESG compliance SaaS serving 50+ enterprise customers in India. CA + 7 years at Deloitte before founding. Three startups in (EazyLeazy, ERP4Impact, GovEVA) plus one micro SaaS (From Excel to Tally). Based in Mumbai.
+**Start reading here**
+- [Nature Doesn't Read Its Own Code](https://meheryar.substack.com/p/nature-doesnt-read-its-own-code): AI writes code faster than anyone can read it. The body solved that problem long ago: cheap checks everywhere, and human judgment saved for what matters.
+- [The Valido Problem](https://meheryar.substack.com/p/the-valido-problem): the danger in AI isn't a bad adviser, it's everyone relying on the same one.
+- [Every Spec Is a Bet](https://meheryar.substack.com/p/every-spec-is-a-bet): once execution is cheap, being clear about the wrong thing just gets you to the error faster.
+- [The Founder Leverage Loop](https://meheryar.substack.com/p/the-founder-leverage-loop): when hands-on work stops teaching you anything, and how to notice.
 
-**Reach me:** [meheryartata@gmail.com](mailto:meheryartata@gmail.com) · [LinkedIn](https://www.linkedin.com/in/meheryar-tata)
+**Background**
+
+VP of Agentic Systems at RippleHire. Before that, I ran engineering, finance and product at GovEVA, an ESG compliance product used by 50+ companies. I co-founded EazyLeazy and ERP4Impact, and spent seven years at Deloitte. Chartered Accountant. Based in Mumbai.
+
+[Essays](https://meheryar.substack.com) · [LinkedIn](https://www.linkedin.com/in/meheryar-tata) · [Email](mailto:meheryartata@gmail.com)
