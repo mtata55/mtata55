@@ -16,6 +16,6 @@ The question behind most of my work: **when agents do the work, how does a perso
 
 **Background**
 
-VP of Agentic Systems at RippleHire. Before that, I ran engineering, finance and product at GovEVA, an ESG compliance product used by 50+ companies. I co-founded EazyLeazy and ERP4Impact, and spent seven years at Deloitte. Chartered Accountant. Based in Mumbai.
+VP of Agentic Systems at [RippleHire](https://www.ripplehire.com). Before that, I ran engineering, finance and product at [GovEVA](https://www.goveva.com), an ESG compliance product used by 50+ companies. I co-founded EazyLeazy and [ERP4Impact](https://erp4impact.com), an ERP for Indian NGOs, and spent seven years at Deloitte. Chartered Accountant. Based in Mumbai.
 
 [Essays](https://meheryar.substack.com) · [LinkedIn](https://www.linkedin.com/in/meheryar-tata) · [Email](mailto:meheryartata@gmail.com)
