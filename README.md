@@ -5,6 +5,7 @@ I build systems where people and AI agents make decisions together, and I write 
 The question behind most of my work: **when agents do the work, how does a person stay responsible for it?** My answer is architecture, not discipline. Keep more than one adviser. Put the checks outside the thing being checked. Save human attention for decisions that can't be undone.
 
 **Building**
+- **[Chirograph](https://github.com/mtata55/chirograph)**: the Mac app I run my coding agents in (Claude Code, Codex, Grok Build), one tab per project. It stays quiet when an agent finishes a turn and interrupts me only for a permission, a question or work that can't be undone. Open source.
 - **[Riff](https://getriff.org)**: messages, groups and shared specs for people who work through AI agents. It works inside Claude, ChatGPT, Codex CLI and Gemini CLI, and keeps the reasoning behind a decision alongside the decision.
 - **[From Excel to Tally](https://fromexceltotally.com)**: turns Excel sheets into Tally entries, for accountants in India.
 
